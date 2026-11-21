@@ -840,8 +840,8 @@
                 "heure": "19:00",
                 "domicile": "US Montauban",
                 "exterieur": "SU Agen",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 16,
+                "scoreExterieur": 15
             },
             {
                 "id": "J11_STADE_AURILLACOIS_COLOMIERS_RUGBY_JEUDI_19_NOVEMBRE",
@@ -850,8 +850,8 @@
                 "heure": "19:30",
                 "domicile": "Stade Aurillacois",
                 "exterieur": "Colomiers Rugby",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 43,
+                "scoreExterieur": 19
             },
             {
                 "id": "J11_AS_BEZIERS_HERAULT_US_DAX_JEUDI_19_NOVEMBRE",
@@ -860,8 +860,8 @@
                 "heure": "19:30",
                 "domicile": "AS Béziers Hérault",
                 "exterieur": "US Dax",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 12,
+                "scoreExterieur": 17
             },
             {
                 "id": "J11_USON_NEVERS_SOYAUX_ANGOULEME_XV_JEUDI_19_NOVEMBRE",
@@ -870,8 +870,8 @@
                 "heure": "19:30",
                 "domicile": "USON Nevers",
                 "exterieur": "Soyaux-Angoulême XV",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 34,
+                "scoreExterieur": 18
             },
             {
                 "id": "J11_NISSA_RUGBY_VALENCE_ROMANS_JEUDI_19_NOVEMBRE",
@@ -880,8 +880,8 @@
                 "heure": "19:30",
                 "domicile": "Nissa Rugby",
                 "exterieur": "Valence Romans",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 35,
+                "scoreExterieur": 37
             },
             {
                 "id": "J11_BIARRITZ_OLYMPIQUE_PB_RC_NARBONNAIS_JEUDI_19_NOVEMBRE",
@@ -890,8 +890,8 @@
                 "heure": "21:00",
                 "domicile": "Biarritz Olympique PB",
                 "exterieur": "RC Narbonnais",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 31,
+                "scoreExterieur": 30
             },
             {
                 "id": "J11_OYONNAX_RUGBY_CA_BRIVE_JEUDI_19_NOVEMBRE",
@@ -900,8 +900,8 @@
                 "heure": "21:00",
                 "domicile": "Oyonnax Rugby",
                 "exterieur": "CA Brive",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 32,
+                "scoreExterieur": 22
             }
         ],
         "J12": [
