@@ -912,8 +912,8 @@
                 "heure": "21:00",
                 "domicile": "CA Brive",
                 "exterieur": "Biarritz Olympique PB",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 64,
+                "scoreExterieur": 26
             },
             {
                 "id": "J12_US_DAX_OYONNAX_RUGBY_JEUDI_26_NOVEMBRE",
