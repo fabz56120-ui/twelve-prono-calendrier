@@ -922,8 +922,8 @@
                 "heure": "19:00",
                 "domicile": "US Dax",
                 "exterieur": "Oyonnax Rugby",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 6,
+                "scoreExterieur": 29
             },
             {
                 "id": "J12_SU_AGEN_AS_BEZIERS_HERAULT_JEUDI_26_NOVEMBRE",
@@ -932,8 +932,8 @@
                 "heure": "19:30",
                 "domicile": "SU Agen",
                 "exterieur": "AS Béziers Hérault",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 55,
+                "scoreExterieur": 18
             },
             {
                 "id": "J12_SOYAUX_ANGOULEME_XV_NISSA_RUGBY_JEUDI_26_NOVEMBRE",
@@ -942,8 +942,8 @@
                 "heure": "19:30",
                 "domicile": "Soyaux-Angoulême XV",
                 "exterieur": "Nissa Rugby",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 36,
+                "scoreExterieur": 21
             },
             {
                 "id": "J12_COLOMIERS_RUGBY_USON_NEVERS_JEUDI_26_NOVEMBRE",
@@ -952,8 +952,8 @@
                 "heure": "19:30",
                 "domicile": "Colomiers Rugby",
                 "exterieur": "USON Nevers",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 42,
+                "scoreExterieur": 31
             },
             {
                 "id": "J12_VALENCE_ROMANS_STADE_AURILLACOIS_JEUDI_26_NOVEMBRE",
@@ -962,8 +962,8 @@
                 "heure": "19:30",
                 "domicile": "Valence Romans",
                 "exterieur": "Stade Aurillacois",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 64,
+                "scoreExterieur": 26
             },
             {
                 "id": "J12_PROVENCE_RUGBY_US_MONTAUBAN_JEUDI_26_NOVEMBRE",
@@ -972,8 +972,8 @@
                 "heure": "21:00",
                 "domicile": "Provence Rugby",
                 "exterieur": "US Montauban",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 48,
+                "scoreExterieur": 18
             },
             {
                 "id": "J12_RC_NARBONNAIS_FC_GRENOBLE_RUGBY_JEUDI_26_NOVEMBRE",
@@ -982,8 +982,8 @@
                 "heure": "21:00",
                 "domicile": "RC Narbonnais",
                 "exterieur": "FC Grenoble Rugby",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 25,
+                "scoreExterieur": 41
             }
         ],
         "J13": [
