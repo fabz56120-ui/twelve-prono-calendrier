@@ -994,8 +994,8 @@
                 "heure": "21:00",
                 "domicile": "Biarritz Olympique PB",
                 "exterieur": "Provence Rugby",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 36,
+                "scoreExterieur": 13
             },
             {
                 "id": "J13_AS_BEZIERS_HERAULT_CA_BRIVE_JEUDI_03_DECEMBRE",
