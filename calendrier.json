@@ -1004,8 +1004,8 @@
                 "heure": "19:00",
                 "domicile": "AS Béziers Hérault",
                 "exterieur": "CA Brive",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 8,
+                "scoreExterieur": 17
             },
             {
                 "id": "J13_STADE_AURILLACOIS_SOYAUX_ANGOULEME_XV_JEUDI_03_DECEMBRE",
@@ -1014,8 +1014,8 @@
                 "heure": "19:30",
                 "domicile": "Stade Aurillacois",
                 "exterieur": "Soyaux-Angoulême XV",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 51,
+                "scoreExterieur": 17
             },
             {
                 "id": "J13_US_MONTAUBAN_VALENCE_ROMANS_JEUDI_03_DECEMBRE",
@@ -1024,8 +1024,8 @@
                 "heure": "19:30",
                 "domicile": "US Montauban",
                 "exterieur": "Valence Romans",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 40,
+                "scoreExterieur": 33
             },
             {
                 "id": "J13_USON_NEVERS_US_DAX_JEUDI_03_DECEMBRE",
@@ -1034,8 +1034,8 @@
                 "heure": "19:30",
                 "domicile": "USON Nevers",
                 "exterieur": "US Dax",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 53,
+                "scoreExterieur": 24
             },
             {
                 "id": "J13_NISSA_RUGBY_COLOMIERS_RUGBY_JEUDI_03_DECEMBRE",
@@ -1044,8 +1044,8 @@
                 "heure": "19:30",
                 "domicile": "Nissa Rugby",
                 "exterieur": "Colomiers Rugby",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 39,
+                "scoreExterieur": 34
             },
             {
                 "id": "J13_RC_NARBONNAIS_SU_AGEN_JEUDI_03_DECEMBRE",
@@ -1054,8 +1054,8 @@
                 "heure": "21:00",
                 "domicile": "RC Narbonnais",
                 "exterieur": "SU Agen",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 21,
+                "scoreExterieur": 46
             },
             {
                 "id": "J13_OYONNAX_RUGBY_FC_GRENOBLE_RUGBY_JEUDI_03_DECEMBRE",
@@ -1064,8 +1064,8 @@
                 "heure": "21:00",
                 "domicile": "Oyonnax Rugby",
                 "exterieur": "FC Grenoble Rugby",
-                "scoreDomicile": null,
-                "scoreExterieur": null
+                "scoreDomicile": 61,
+                "scoreExterieur": 5
             }
         ],
         "J14": [
