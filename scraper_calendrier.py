@@ -64,6 +64,28 @@ def creer_match_id(journee, domicile, exterieur, date):
     ])
 
 
+def nettoyer_date_app(date):
+    """Reproduit NettoyerDate() dans Unity pour construire l'ID historique."""
+    if not date:
+        return ""
+    morceaux = date.strip().split()
+    if len(morceaux) >= 3:
+        return f"{morceaux[1]} {morceaux[2]}".upper()
+    return date.upper()
+
+
+def calculer_id_firestore(match):
+    """Construit l'ID Firestore historique, sans la journee."""
+    date = nettoyer_date_app(match.get("date"))
+    if not date or not match.get("domicile") or not match.get("exterieur"):
+        return None
+    return "_".join([
+        normaliser_texte(match["domicile"]),
+        normaliser_texte(match["exterieur"]),
+        normaliser_texte(date),
+    ])
+
+
 def extraire_section_journee(texte, numero):
     motifs = [
         f"JOURNÉE {numero}", f"JOURNEE {numero}",
@@ -303,7 +325,15 @@ def fusionner_calendrier(ancien, nouveau):
             match = dict(ancien_match)
             match.update(nouveau_match)
 
-          
+            # ID Firestore figé : priorité à l'ID déjà stocké. Lors de la
+            # première migration, le calcul se fait depuis l'ancienne date,
+            # celle qui correspond aux cartes Unity et aux documents existants.
+            match["idFirestore"] = (
+                ancien_match.get("idFirestore")
+                or calculer_id_firestore(ancien_match)
+                or calculer_id_firestore(match)
+                or ""
+            )
 
             # Ne jamais effacer une donnée existante avec une valeur vide.
             for champ in (
@@ -342,7 +372,7 @@ def completer_heures(calendrier, horaires_rr):
 
     for matchs in calendrier["journees"].values():
         for match in matchs:
-            if match.get("heure"):
+            if match.get("heure") and match.get("heure") != "00:00":
                 continue
 
             heures = index.get(
