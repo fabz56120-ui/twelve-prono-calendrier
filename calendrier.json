@@ -1180,8 +1180,8 @@
                 "heure": "21:00",
                 "domicile": "Provence Rugby",
                 "exterieur": "CA Brive",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
+                "scoreDomicile": 48,
+                "scoreExterieur": 20,
                 "idFirestore": "PROVENCE_RUGBY_CA_BRIVE_10_DECEMBRE"
             },
             {
@@ -1354,32 +1354,10 @@
         ],
         "J16": [
             {
-                "id": "J16_SU_AGEN_USON_NEVERS_JEUDI_07_JANVIER_VENDREDI_08_JANVIER",
+                "id": "J16_SOYAUX_ANGOULEME_XV_OYONNAX_RUGBY_JEUDI_07_JANVIER",
                 "journee": "J16",
-                "date": "JEUDI 07 JANVIER – VENDREDI 08 JANVIER",
+                "date": "JEUDI 07 JANVIER",
                 "heure": "21:00",
-                "domicile": "SU Agen",
-                "exterieur": "USON Nevers",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
-                "idFirestore": "SU_AGEN_USON_NEVERS_07_JANVIER"
-            },
-            {
-                "id": "J16_PROVENCE_RUGBY_VALENCE_ROMANS_JEUDI_07_JANVIER_VENDREDI_08_JANVIER",
-                "journee": "J16",
-                "date": "JEUDI 07 JANVIER – VENDREDI 08 JANVIER",
-                "heure": "19:30",
-                "domicile": "Provence Rugby",
-                "exterieur": "Valence Romans",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
-                "idFirestore": "PROVENCE_RUGBY_VALENCE_ROMANS_07_JANVIER"
-            },
-            {
-                "id": "J16_SOYAUX_ANGOULEME_XV_OYONNAX_RUGBY_JEUDI_07_JANVIER_VENDREDI_08_JANVIER",
-                "journee": "J16",
-                "date": "JEUDI 07 JANVIER – VENDREDI 08 JANVIER",
-                "heure": "19:30",
                 "domicile": "Soyaux-Angoulême XV",
                 "exterieur": "Oyonnax Rugby",
                 "scoreDomicile": null,
@@ -1387,21 +1365,10 @@
                 "idFirestore": "SOYAUX_ANGOULEME_XV_OYONNAX_RUGBY_07_JANVIER"
             },
             {
-                "id": "J16_BIARRITZ_OLYMPIQUE_PB_STADE_AURILLACOIS_JEUDI_07_JANVIER_VENDREDI_08_JANVIER",
+                "id": "J16_COLOMIERS_RUGBY_CA_BRIVE_JEUDI_07_JANVIER",
                 "journee": "J16",
-                "date": "JEUDI 07 JANVIER – VENDREDI 08 JANVIER",
-                "heure": "21:00",
-                "domicile": "Biarritz Olympique PB",
-                "exterieur": "Stade Aurillacois",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
-                "idFirestore": "BIARRITZ_OLYMPIQUE_PB_STADE_AURILLACOIS_07_JANVIER"
-            },
-            {
-                "id": "J16_COLOMIERS_RUGBY_CA_BRIVE_JEUDI_07_JANVIER_VENDREDI_08_JANVIER",
-                "journee": "J16",
-                "date": "JEUDI 07 JANVIER – VENDREDI 08 JANVIER",
-                "heure": "21:00",
+                "date": "VENDREDI 08 JANVIER",
+                "heure": "19:00",
                 "domicile": "Colomiers Rugby",
                 "exterieur": "CA Brive",
                 "scoreDomicile": null,
@@ -1409,9 +1376,20 @@
                 "idFirestore": "COLOMIERS_RUGBY_CA_BRIVE_07_JANVIER"
             },
             {
-                "id": "J16_FC_GRENOBLE_RUGBY_AS_BEZIERS_HERAULT_JEUDI_07_JANVIER_VENDREDI_08_JANVIER",
+                "id": "J16_SU_AGEN_USON_NEVERS_JEUDI_07_JANVIER",
                 "journee": "J16",
-                "date": "JEUDI 07 JANVIER – VENDREDI 08 JANVIER",
+                "date": "VENDREDI 08 JANVIER",
+                "heure": "19:30",
+                "domicile": "SU Agen",
+                "exterieur": "USON Nevers",
+                "scoreDomicile": null,
+                "scoreExterieur": null,
+                "idFirestore": "SU_AGEN_USON_NEVERS_07_JANVIER"
+            },
+            {
+                "id": "J16_FC_GRENOBLE_RUGBY_AS_BEZIERS_HERAULT_JEUDI_07_JANVIER",
+                "journee": "J16",
+                "date": "VENDREDI 08 JANVIER",
                 "heure": "19:30",
                 "domicile": "FC Grenoble Rugby",
                 "exterieur": "AS Béziers Hérault",
@@ -1420,9 +1398,9 @@
                 "idFirestore": "FC_GRENOBLE_RUGBY_AS_BEZIERS_HERAULT_07_JANVIER"
             },
             {
-                "id": "J16_RC_NARBONNAIS_US_MONTAUBAN_JEUDI_07_JANVIER_VENDREDI_08_JANVIER",
+                "id": "J16_RC_NARBONNAIS_US_MONTAUBAN_JEUDI_07_JANVIER",
                 "journee": "J16",
-                "date": "JEUDI 07 JANVIER – VENDREDI 08 JANVIER",
+                "date": "VENDREDI 08 JANVIER",
                 "heure": "19:30",
                 "domicile": "RC Narbonnais",
                 "exterieur": "US Montauban",
@@ -1431,15 +1409,37 @@
                 "idFirestore": "RC_NARBONNAIS_US_MONTAUBAN_07_JANVIER"
             },
             {
-                "id": "J16_NISSA_RUGBY_US_DAX_JEUDI_07_JANVIER_VENDREDI_08_JANVIER",
+                "id": "J16_NISSA_RUGBY_US_DAX_JEUDI_07_JANVIER",
                 "journee": "J16",
-                "date": "JEUDI 07 JANVIER – VENDREDI 08 JANVIER",
+                "date": "VENDREDI 08 JANVIER",
                 "heure": "19:30",
                 "domicile": "Nissa Rugby",
                 "exterieur": "US Dax",
                 "scoreDomicile": null,
                 "scoreExterieur": null,
                 "idFirestore": "NISSA_RUGBY_US_DAX_07_JANVIER"
+            },
+            {
+                "id": "J16_PROVENCE_RUGBY_VALENCE_ROMANS_JEUDI_07_JANVIER",
+                "journee": "J16",
+                "date": "VENDREDI 08 JANVIER",
+                "heure": "21:00",
+                "domicile": "Provence Rugby",
+                "exterieur": "Valence Romans",
+                "scoreDomicile": null,
+                "scoreExterieur": null,
+                "idFirestore": "PROVENCE_RUGBY_VALENCE_ROMANS_07_JANVIER"
+            },
+            {
+                "id": "J16_BIARRITZ_OLYMPIQUE_PB_STADE_AURILLACOIS_JEUDI_07_JANVIER",
+                "journee": "J16",
+                "date": "VENDREDI 08 JANVIER",
+                "heure": "21:00",
+                "domicile": "Biarritz Olympique PB",
+                "exterieur": "Stade Aurillacois",
+                "scoreDomicile": null,
+                "scoreExterieur": null,
+                "idFirestore": "BIARRITZ_OLYMPIQUE_PB_STADE_AURILLACOIS_07_JANVIER"
             }
         ],
         "J17": [
