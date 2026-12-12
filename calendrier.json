@@ -1191,8 +1191,8 @@
                 "heure": "19:00",
                 "domicile": "Colomiers Rugby",
                 "exterieur": "US Montauban",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
+                "scoreDomicile": 21,
+                "scoreExterieur": 26,
                 "idFirestore": "COLOMIERS_RUGBY_US_MONTAUBAN_11_DECEMBRE"
             },
             {
@@ -1202,8 +1202,8 @@
                 "heure": "19:30",
                 "domicile": "Soyaux-Angoulême XV",
                 "exterieur": "AS Béziers Hérault",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
+                "scoreDomicile": 45,
+                "scoreExterieur": 10,
                 "idFirestore": "SOYAUX_ANGOULEME_XV_AS_BEZIERS_HERAULT_11_DECEMBRE"
             },
             {
@@ -1213,8 +1213,8 @@
                 "heure": "19:30",
                 "domicile": "FC Grenoble Rugby",
                 "exterieur": "USON Nevers",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
+                "scoreDomicile": 36,
+                "scoreExterieur": 16,
                 "idFirestore": "FC_GRENOBLE_RUGBY_USON_NEVERS_11_DECEMBRE"
             },
             {
@@ -1224,8 +1224,8 @@
                 "heure": "19:30",
                 "domicile": "Nissa Rugby",
                 "exterieur": "Oyonnax Rugby",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
+                "scoreDomicile": 16,
+                "scoreExterieur": 43,
                 "idFirestore": "NISSA_RUGBY_OYONNAX_RUGBY_11_DECEMBRE"
             },
             {
@@ -1235,8 +1235,8 @@
                 "heure": "19:30",
                 "domicile": "Valence Romans",
                 "exterieur": "RC Narbonnais",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
+                "scoreDomicile": 46,
+                "scoreExterieur": 10,
                 "idFirestore": "VALENCE_ROMANS_RC_NARBONNAIS_11_DECEMBRE"
             },
             {
@@ -1246,8 +1246,8 @@
                 "heure": "21:00",
                 "domicile": "SU Agen",
                 "exterieur": "Stade Aurillacois",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
+                "scoreDomicile": 26,
+                "scoreExterieur": 16,
                 "idFirestore": "SU_AGEN_STADE_AURILLACOIS_11_DECEMBRE"
             },
             {
@@ -1257,8 +1257,8 @@
                 "heure": "21:00",
                 "domicile": "US Dax",
                 "exterieur": "Biarritz Olympique PB",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
+                "scoreDomicile": 29,
+                "scoreExterieur": 10,
                 "idFirestore": "US_DAX_BIARRITZ_OLYMPIQUE_PB_11_DECEMBRE"
             }
         ],
