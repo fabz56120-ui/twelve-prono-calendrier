@@ -1270,8 +1270,8 @@
                 "heure": "21:00",
                 "domicile": "US Dax",
                 "exterieur": "FC Grenoble Rugby",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
+                "scoreDomicile": 24,
+                "scoreExterieur": 17,
                 "idFirestore": "US_DAX_FC_GRENOBLE_RUGBY_17_DECEMBRE"
             },
             {
@@ -1444,10 +1444,10 @@
         ],
         "J17": [
             {
-                "id": "J17_STADE_AURILLACOIS_PROVENCE_RUGBY_JEUDI_14_JANVIER_VENDREDI_15_JANVIER",
+                "id": "J17_STADE_AURILLACOIS_PROVENCE_RUGBY_VENDREDI_15_JANVIER",
                 "journee": "J17",
-                "date": "JEUDI 14 JANVIER – VENDREDI 15 JANVIER",
-                "heure": "19:30",
+                "date": "VENDREDI 15 JANVIER",
+                "heure": "19:00",
                 "domicile": "Stade Aurillacois",
                 "exterieur": "Provence Rugby",
                 "scoreDomicile": null,
@@ -1455,9 +1455,9 @@
                 "idFirestore": "STADE_AURILLACOIS_PROVENCE_RUGBY_14_JANVIER"
             },
             {
-                "id": "J17_AS_BEZIERS_HERAULT_COLOMIERS_RUGBY_JEUDI_14_JANVIER_VENDREDI_15_JANVIER",
+                "id": "J17_AS_BEZIERS_HERAULT_COLOMIERS_RUGBY_VENDREDI_15_JANVIER",
                 "journee": "J17",
-                "date": "JEUDI 14 JANVIER – VENDREDI 15 JANVIER",
+                "date": "VENDREDI 15 JANVIER",
                 "heure": "19:30",
                 "domicile": "AS Béziers Hérault",
                 "exterieur": "Colomiers Rugby",
@@ -1466,20 +1466,9 @@
                 "idFirestore": "AS_BEZIERS_HERAULT_COLOMIERS_RUGBY_14_JANVIER"
             },
             {
-                "id": "J17_CA_BRIVE_SU_AGEN_JEUDI_14_JANVIER_VENDREDI_15_JANVIER",
+                "id": "J17_US_DAX_SOYAUX_ANGOULEME_XV_VENDREDI_15_JANVIER",
                 "journee": "J17",
-                "date": "JEUDI 14 JANVIER – VENDREDI 15 JANVIER",
-                "heure": "21:00",
-                "domicile": "CA Brive",
-                "exterieur": "SU Agen",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
-                "idFirestore": "CA_BRIVE_SU_AGEN_14_JANVIER"
-            },
-            {
-                "id": "J17_US_DAX_SOYAUX_ANGOULEME_XV_JEUDI_14_JANVIER_VENDREDI_15_JANVIER",
-                "journee": "J17",
-                "date": "JEUDI 14 JANVIER – VENDREDI 15 JANVIER",
+                "date": "VENDREDI 15 JANVIER",
                 "heure": "19:30",
                 "domicile": "US Dax",
                 "exterieur": "Soyaux-Angoulême XV",
@@ -1488,31 +1477,9 @@
                 "idFirestore": "US_DAX_SOYAUX_ANGOULEME_XV_14_JANVIER"
             },
             {
-                "id": "J17_US_MONTAUBAN_BIARRITZ_OLYMPIQUE_PB_JEUDI_14_JANVIER_VENDREDI_15_JANVIER",
+                "id": "J17_OYONNAX_RUGBY_RC_NARBONNAIS_VENDREDI_15_JANVIER",
                 "journee": "J17",
-                "date": "JEUDI 14 JANVIER – VENDREDI 15 JANVIER",
-                "heure": "19:30",
-                "domicile": "US Montauban",
-                "exterieur": "Biarritz Olympique PB",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
-                "idFirestore": "US_MONTAUBAN_BIARRITZ_OLYMPIQUE_PB_14_JANVIER"
-            },
-            {
-                "id": "J17_USON_NEVERS_NISSA_RUGBY_JEUDI_14_JANVIER_VENDREDI_15_JANVIER",
-                "journee": "J17",
-                "date": "JEUDI 14 JANVIER – VENDREDI 15 JANVIER",
-                "heure": "19:30",
-                "domicile": "USON Nevers",
-                "exterieur": "Nissa Rugby",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
-                "idFirestore": "USON_NEVERS_NISSA_RUGBY_14_JANVIER"
-            },
-            {
-                "id": "J17_OYONNAX_RUGBY_RC_NARBONNAIS_JEUDI_14_JANVIER_VENDREDI_15_JANVIER",
-                "journee": "J17",
-                "date": "JEUDI 14 JANVIER – VENDREDI 15 JANVIER",
+                "date": "VENDREDI 15 JANVIER",
                 "heure": "19:30",
                 "domicile": "Oyonnax Rugby",
                 "exterieur": "RC Narbonnais",
@@ -1521,15 +1488,48 @@
                 "idFirestore": "OYONNAX_RUGBY_RC_NARBONNAIS_14_JANVIER"
             },
             {
-                "id": "J17_VALENCE_ROMANS_FC_GRENOBLE_RUGBY_JEUDI_14_JANVIER_VENDREDI_15_JANVIER",
+                "id": "J17_VALENCE_ROMANS_FC_GRENOBLE_RUGBY_VENDREDI_15_JANVIER",
                 "journee": "J17",
-                "date": "JEUDI 14 JANVIER – VENDREDI 15 JANVIER",
-                "heure": "21:00",
+                "date": "VENDREDI 15 JANVIER",
+                "heure": "19:30",
                 "domicile": "Valence Romans",
                 "exterieur": "FC Grenoble Rugby",
                 "scoreDomicile": null,
                 "scoreExterieur": null,
                 "idFirestore": "VALENCE_ROMANS_FC_GRENOBLE_RUGBY_14_JANVIER"
+            },
+            {
+                "id": "J17_US_MONTAUBAN_BIARRITZ_OLYMPIQUE_PB_VENDREDI_15_JANVIER",
+                "journee": "J17",
+                "date": "VENDREDI 15 JANVIER",
+                "heure": "21:00",
+                "domicile": "US Montauban",
+                "exterieur": "Biarritz Olympique PB",
+                "scoreDomicile": null,
+                "scoreExterieur": null,
+                "idFirestore": "US_MONTAUBAN_BIARRITZ_OLYMPIQUE_PB_14_JANVIER"
+            },
+            {
+                "id": "J17_USON_NEVERS_NISSA_RUGBY_VENDREDI_15_JANVIER",
+                "journee": "J17",
+                "date": "VENDREDI 15 JANVIER",
+                "heure": "21:00",
+                "domicile": "USON Nevers",
+                "exterieur": "Nissa Rugby",
+                "scoreDomicile": null,
+                "scoreExterieur": null,
+                "idFirestore": "USON_NEVERS_NISSA_RUGBY_14_JANVIER"
+            },
+            {
+                "id": "J17_CA_BRIVE_SU_AGEN_VENDREDI_15_JANVIER",
+                "journee": "J17",
+                "date": "SAMEDI 16 JANVIER",
+                "heure": "21:00",
+                "domicile": "CA Brive",
+                "exterieur": "SU Agen",
+                "scoreDomicile": null,
+                "scoreExterieur": null,
+                "idFirestore": "CA_BRIVE_SU_AGEN_14_JANVIER"
             }
         ],
         "J18": [
