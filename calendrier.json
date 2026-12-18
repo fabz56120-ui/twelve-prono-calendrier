@@ -1281,8 +1281,8 @@
                 "heure": "19:00",
                 "domicile": "USON Nevers",
                 "exterieur": "Provence Rugby",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
+                "scoreDomicile": 29,
+                "scoreExterieur": 31,
                 "idFirestore": "USON_NEVERS_PROVENCE_RUGBY_18_DECEMBRE"
             },
             {
@@ -1292,8 +1292,8 @@
                 "heure": "19:30",
                 "domicile": "Stade Aurillacois",
                 "exterieur": "RC Narbonnais",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
+                "scoreDomicile": 57,
+                "scoreExterieur": 35,
                 "idFirestore": "STADE_AURILLACOIS_RC_NARBONNAIS_18_DECEMBRE"
             },
             {
@@ -1303,8 +1303,8 @@
                 "heure": "19:30",
                 "domicile": "US Montauban",
                 "exterieur": "Nissa Rugby",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
+                "scoreDomicile": 19,
+                "scoreExterieur": 34,
                 "idFirestore": "US_MONTAUBAN_NISSA_RUGBY_18_DECEMBRE"
             },
             {
@@ -1314,8 +1314,8 @@
                 "heure": "19:30",
                 "domicile": "Oyonnax Rugby",
                 "exterieur": "Colomiers Rugby",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
+                "scoreDomicile": 33,
+                "scoreExterieur": 10,
                 "idFirestore": "OYONNAX_RUGBY_COLOMIERS_RUGBY_18_DECEMBRE"
             },
             {
@@ -1325,8 +1325,8 @@
                 "heure": "19:30",
                 "domicile": "Valence Romans",
                 "exterieur": "SU Agen",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
+                "scoreDomicile": 59,
+                "scoreExterieur": 3,
                 "idFirestore": "VALENCE_ROMANS_SU_AGEN_18_DECEMBRE"
             },
             {
@@ -1336,8 +1336,8 @@
                 "heure": "21:00",
                 "domicile": "AS Béziers Hérault",
                 "exterieur": "Biarritz Olympique PB",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
+                "scoreDomicile": 22,
+                "scoreExterieur": 28,
                 "idFirestore": "AS_BEZIERS_HERAULT_BIARRITZ_OLYMPIQUE_PB_18_DECEMBRE"
             },
             {
@@ -1347,8 +1347,8 @@
                 "heure": "21:00",
                 "domicile": "CA Brive",
                 "exterieur": "Soyaux-Angoulême XV",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
+                "scoreDomicile": 13,
+                "scoreExterieur": 17,
                 "idFirestore": "CA_BRIVE_SOYAUX_ANGOULEME_XV_18_DECEMBRE"
             }
         ],
@@ -2614,9 +2614,9 @@
         ],
         "J30": [
             {
-                "id": "J30_SU_AGEN_PROVENCE_RUGBY_JEUDI_13_MAI_VENDREDI_14_MAI",
+                "id": "J30_SU_AGEN_PROVENCE_RUGBY_VENDREDI_14_MAI",
                 "journee": "J30",
-                "date": "JEUDI 13 MAI – VENDREDI 14 MAI",
+                "date": "VENDREDI 14 MAI",
                 "heure": "21:00",
                 "domicile": "SU Agen",
                 "exterieur": "Provence Rugby",
@@ -2625,10 +2625,10 @@
                 "idFirestore": "SU_AGEN_PROVENCE_RUGBY_13_MAI"
             },
             {
-                "id": "J30_STADE_AURILLACOIS_NISSA_RUGBY_JEUDI_13_MAI_VENDREDI_14_MAI",
+                "id": "J30_STADE_AURILLACOIS_NISSA_RUGBY_VENDREDI_14_MAI",
                 "journee": "J30",
-                "date": "JEUDI 13 MAI – VENDREDI 14 MAI",
-                "heure": "19:30",
+                "date": "VENDREDI 14 MAI",
+                "heure": "21:00",
                 "domicile": "Stade Aurillacois",
                 "exterieur": "Nissa Rugby",
                 "scoreDomicile": null,
@@ -2636,9 +2636,9 @@
                 "idFirestore": "STADE_AURILLACOIS_NISSA_RUGBY_13_MAI"
             },
             {
-                "id": "J30_BIARRITZ_OLYMPIQUE_PB_CA_BRIVE_JEUDI_13_MAI_VENDREDI_14_MAI",
+                "id": "J30_BIARRITZ_OLYMPIQUE_PB_CA_BRIVE_VENDREDI_14_MAI",
                 "journee": "J30",
-                "date": "JEUDI 13 MAI – VENDREDI 14 MAI",
+                "date": "VENDREDI 14 MAI",
                 "heure": "21:00",
                 "domicile": "Biarritz Olympique PB",
                 "exterieur": "CA Brive",
@@ -2647,9 +2647,9 @@
                 "idFirestore": "BIARRITZ_OLYMPIQUE_PB_CA_BRIVE_13_MAI"
             },
             {
-                "id": "J30_FC_GRENOBLE_RUGBY_SOYAUX_ANGOULEME_XV_JEUDI_13_MAI_VENDREDI_14_MAI",
+                "id": "J30_FC_GRENOBLE_RUGBY_SOYAUX_ANGOULEME_XV_VENDREDI_14_MAI",
                 "journee": "J30",
-                "date": "JEUDI 13 MAI – VENDREDI 14 MAI",
+                "date": "VENDREDI 14 MAI",
                 "heure": "21:00",
                 "domicile": "FC Grenoble Rugby",
                 "exterieur": "Soyaux-Angoulême XV",
@@ -2658,10 +2658,10 @@
                 "idFirestore": "FC_GRENOBLE_RUGBY_SOYAUX_ANGOULEME_XV_13_MAI"
             },
             {
-                "id": "J30_US_MONTAUBAN_US_DAX_JEUDI_13_MAI_VENDREDI_14_MAI",
+                "id": "J30_US_MONTAUBAN_US_DAX_VENDREDI_14_MAI",
                 "journee": "J30",
-                "date": "JEUDI 13 MAI – VENDREDI 14 MAI",
-                "heure": "19:30",
+                "date": "VENDREDI 14 MAI",
+                "heure": "21:00",
                 "domicile": "US Montauban",
                 "exterieur": "US Dax",
                 "scoreDomicile": null,
@@ -2669,10 +2669,10 @@
                 "idFirestore": "US_MONTAUBAN_US_DAX_13_MAI"
             },
             {
-                "id": "J30_RC_NARBONNAIS_COLOMIERS_RUGBY_JEUDI_13_MAI_VENDREDI_14_MAI",
+                "id": "J30_RC_NARBONNAIS_COLOMIERS_RUGBY_VENDREDI_14_MAI",
                 "journee": "J30",
-                "date": "JEUDI 13 MAI – VENDREDI 14 MAI",
-                "heure": "19:30",
+                "date": "VENDREDI 14 MAI",
+                "heure": "21:00",
                 "domicile": "RC Narbonnais",
                 "exterieur": "Colomiers Rugby",
                 "scoreDomicile": null,
@@ -2680,10 +2680,10 @@
                 "idFirestore": "RC_NARBONNAIS_COLOMIERS_RUGBY_13_MAI"
             },
             {
-                "id": "J30_USON_NEVERS_AS_BEZIERS_HERAULT_JEUDI_13_MAI_VENDREDI_14_MAI",
+                "id": "J30_USON_NEVERS_AS_BEZIERS_HERAULT_VENDREDI_14_MAI",
                 "journee": "J30",
-                "date": "JEUDI 13 MAI – VENDREDI 14 MAI",
-                "heure": "19:30",
+                "date": "VENDREDI 14 MAI",
+                "heure": "21:00",
                 "domicile": "USON Nevers",
                 "exterieur": "AS Béziers Hérault",
                 "scoreDomicile": null,
@@ -2691,10 +2691,10 @@
                 "idFirestore": "USON_NEVERS_AS_BEZIERS_HERAULT_13_MAI"
             },
             {
-                "id": "J30_VALENCE_ROMANS_OYONNAX_RUGBY_JEUDI_13_MAI_VENDREDI_14_MAI",
+                "id": "J30_VALENCE_ROMANS_OYONNAX_RUGBY_VENDREDI_14_MAI",
                 "journee": "J30",
-                "date": "JEUDI 13 MAI – VENDREDI 14 MAI",
-                "heure": "19:00",
+                "date": "VENDREDI 14 MAI",
+                "heure": "21:00",
                 "domicile": "Valence Romans",
                 "exterieur": "Oyonnax Rugby",
                 "scoreDomicile": null,
