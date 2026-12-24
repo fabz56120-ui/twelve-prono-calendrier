@@ -1534,20 +1534,9 @@
         ],
         "J18": [
             {
-                "id": "J18_SU_AGEN_US_MONTAUBAN_JEUDI_21_JANVIER_VENDREDI_22_JANVIER",
+                "id": "J18_PROVENCE_RUGBY_FC_GRENOBLE_RUGBY_JEUDI_21_JANVIER",
                 "journee": "J18",
-                "date": "JEUDI 21 JANVIER – VENDREDI 22 JANVIER",
-                "heure": "19:00",
-                "domicile": "SU Agen",
-                "exterieur": "US Montauban",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
-                "idFirestore": "SU_AGEN_US_MONTAUBAN_21_JANVIER"
-            },
-            {
-                "id": "J18_PROVENCE_RUGBY_FC_GRENOBLE_RUGBY_JEUDI_21_JANVIER_VENDREDI_22_JANVIER",
-                "journee": "J18",
-                "date": "JEUDI 21 JANVIER – VENDREDI 22 JANVIER",
+                "date": "JEUDI 21 JANVIER",
                 "heure": "21:00",
                 "domicile": "Provence Rugby",
                 "exterieur": "FC Grenoble Rugby",
@@ -1556,20 +1545,20 @@
                 "idFirestore": "PROVENCE_RUGBY_FC_GRENOBLE_RUGBY_21_JANVIER"
             },
             {
-                "id": "J18_SOYAUX_ANGOULEME_XV_VALENCE_ROMANS_JEUDI_21_JANVIER_VENDREDI_22_JANVIER",
+                "id": "J18_NISSA_RUGBY_CA_BRIVE_JEUDI_21_JANVIER",
                 "journee": "J18",
-                "date": "JEUDI 21 JANVIER – VENDREDI 22 JANVIER",
-                "heure": "19:30",
-                "domicile": "Soyaux-Angoulême XV",
-                "exterieur": "Valence Romans",
+                "date": "VENDREDI 22 JANVIER",
+                "heure": "19:00",
+                "domicile": "Nissa Rugby",
+                "exterieur": "CA Brive",
                 "scoreDomicile": null,
                 "scoreExterieur": null,
-                "idFirestore": "SOYAUX_ANGOULEME_XV_VALENCE_ROMANS_21_JANVIER"
+                "idFirestore": "NISSA_RUGBY_CA_BRIVE_21_JANVIER"
             },
             {
-                "id": "J18_BIARRITZ_OLYMPIQUE_PB_USON_NEVERS_JEUDI_21_JANVIER_VENDREDI_22_JANVIER",
+                "id": "J18_BIARRITZ_OLYMPIQUE_PB_USON_NEVERS_JEUDI_21_JANVIER",
                 "journee": "J18",
-                "date": "JEUDI 21 JANVIER – VENDREDI 22 JANVIER",
+                "date": "VENDREDI 22 JANVIER",
                 "heure": "19:30",
                 "domicile": "Biarritz Olympique PB",
                 "exterieur": "USON Nevers",
@@ -1578,9 +1567,9 @@
                 "idFirestore": "BIARRITZ_OLYMPIQUE_PB_USON_NEVERS_21_JANVIER"
             },
             {
-                "id": "J18_COLOMIERS_RUGBY_STADE_AURILLACOIS_JEUDI_21_JANVIER_VENDREDI_22_JANVIER",
+                "id": "J18_COLOMIERS_RUGBY_STADE_AURILLACOIS_JEUDI_21_JANVIER",
                 "journee": "J18",
-                "date": "JEUDI 21 JANVIER – VENDREDI 22 JANVIER",
+                "date": "VENDREDI 22 JANVIER",
                 "heure": "19:30",
                 "domicile": "Colomiers Rugby",
                 "exterieur": "Stade Aurillacois",
@@ -1589,9 +1578,9 @@
                 "idFirestore": "COLOMIERS_RUGBY_STADE_AURILLACOIS_21_JANVIER"
             },
             {
-                "id": "J18_RC_NARBONNAIS_US_DAX_JEUDI_21_JANVIER_VENDREDI_22_JANVIER",
+                "id": "J18_RC_NARBONNAIS_US_DAX_JEUDI_21_JANVIER",
                 "journee": "J18",
-                "date": "JEUDI 21 JANVIER – VENDREDI 22 JANVIER",
+                "date": "VENDREDI 22 JANVIER",
                 "heure": "19:30",
                 "domicile": "RC Narbonnais",
                 "exterieur": "US Dax",
@@ -1600,26 +1589,37 @@
                 "idFirestore": "RC_NARBONNAIS_US_DAX_21_JANVIER"
             },
             {
-                "id": "J18_NISSA_RUGBY_CA_BRIVE_JEUDI_21_JANVIER_VENDREDI_22_JANVIER",
+                "id": "J18_OYONNAX_RUGBY_AS_BEZIERS_HERAULT_JEUDI_21_JANVIER",
                 "journee": "J18",
-                "date": "JEUDI 21 JANVIER – VENDREDI 22 JANVIER",
-                "heure": "19:30",
-                "domicile": "Nissa Rugby",
-                "exterieur": "CA Brive",
-                "scoreDomicile": null,
-                "scoreExterieur": null,
-                "idFirestore": "NISSA_RUGBY_CA_BRIVE_21_JANVIER"
-            },
-            {
-                "id": "J18_OYONNAX_RUGBY_AS_BEZIERS_HERAULT_JEUDI_21_JANVIER_VENDREDI_22_JANVIER",
-                "journee": "J18",
-                "date": "JEUDI 21 JANVIER – VENDREDI 22 JANVIER",
+                "date": "VENDREDI 22 JANVIER",
                 "heure": "19:30",
                 "domicile": "Oyonnax Rugby",
                 "exterieur": "AS Béziers Hérault",
                 "scoreDomicile": null,
                 "scoreExterieur": null,
                 "idFirestore": "OYONNAX_RUGBY_AS_BEZIERS_HERAULT_21_JANVIER"
+            },
+            {
+                "id": "J18_SU_AGEN_US_MONTAUBAN_JEUDI_21_JANVIER",
+                "journee": "J18",
+                "date": "VENDREDI 22 JANVIER",
+                "heure": "21:00",
+                "domicile": "SU Agen",
+                "exterieur": "US Montauban",
+                "scoreDomicile": null,
+                "scoreExterieur": null,
+                "idFirestore": "SU_AGEN_US_MONTAUBAN_21_JANVIER"
+            },
+            {
+                "id": "J18_SOYAUX_ANGOULEME_XV_VALENCE_ROMANS_JEUDI_21_JANVIER",
+                "journee": "J18",
+                "date": "VENDREDI 22 JANVIER",
+                "heure": "21:00",
+                "domicile": "Soyaux-Angoulême XV",
+                "exterieur": "Valence Romans",
+                "scoreDomicile": null,
+                "scoreExterieur": null,
+                "idFirestore": "SOYAUX_ANGOULEME_XV_VALENCE_ROMANS_21_JANVIER"
             }
         ],
         "J19": [
